@@ -12,3 +12,7 @@ The functions available are:
 
 ### Authentication
 To know how to authenticate the users, check [Authentication](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Authentication)
+### Classes
+The different classes available are:
+* [Comment](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Comment-class)
+* [Thread](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Thread-class)
