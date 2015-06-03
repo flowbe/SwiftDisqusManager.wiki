@@ -13,4 +13,4 @@ disqusManager.createPost("Hello world!", inThread: threadID, withParent: "2345",
     // Failed !
 })
 ```
-NB: You need to be authenticated to use this function, see [Authentication](https://github.com/TheFlow95/SwiftDisqusManager/wiki/authentication). You can check if the user is authenticated with `isUserAuthenticated()`.
+NB: You need to be authenticated to use this function, see [Authentication](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Authentication). You can check if the user is authenticated with `isUserAuthenticated()`.
