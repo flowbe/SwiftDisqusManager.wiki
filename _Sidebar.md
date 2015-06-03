@@ -1,6 +1,6 @@
-**[Home](https://github.com/TheFlow95/SwiftDisqusManager/wiki)**
+### [Home](https://github.com/TheFlow95/SwiftDisqusManager/wiki)
 
-**[Getting Started](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Getting-Started)**
+### [Getting Started](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Getting-Started)
 
 # Functions
 * [listPostsInThread](https://github.com/TheFlow95/SwiftDisqusManager/wiki/listPostInThread)
