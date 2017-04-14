@@ -1,5 +1,5 @@
 ## Welcome to the SwiftDisqusManager wiki!
-This wiki will help you to understand how to user SwiftDisqusManager.
+This wiki will help you to understand how to use SwiftDisqusManager.
 
 To get started, check [Getting Started](https://github.com/TheFlow95/SwiftDisqusManager/wiki/Getting-Started).
 ### Functions
